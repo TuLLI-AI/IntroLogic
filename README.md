@@ -25,6 +25,7 @@ on what's covered in the main readings*).
 | 3 | 3.11. | Propositional Logic 1 | [pdf](slides/lecture3.pdf)  | [Propositional Logic Intro](readings/prop_logic1.pdf) | [logic/proofs 🔒](https://drive.proton.me/urls/TT83VE1GJR#cXSAkuHl1O61)  | [exercises](homework/homework_3.pdf) |
 | 4 | 10.11. | Propositional Logic 2 | [pdf](slides/lecture4.pdf) | [Propositional Logic: Semantics](readings/prop_logic2.pdf) |  | |
 | 5 | 17.11. | Predicate Logic 1 | [pdf](slides/lecture5.pdf) | [Predicate Logic](readings/predicate_logic.pdf) | [quantified logic 🔒](https://drive.proton.me/urls/4V0JSMJSDG#vhNAnL306kFw) | [exercises](homework/homework_4.pdf) |
+| 6 | 24.11. | Predicate Logic 2 | [pdf](slides/lecture6.pdf) | [Predicate Logic](readings/predicate_logic.pdf) |  |  |
 
 ## Tutor sessions 
 
