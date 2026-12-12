@@ -27,7 +27,7 @@ on what's covered in the main readings*).
 | 5 | 17.11. | Predicate Logic 1 | [pdf](slides/lecture5.pdf) | [Predicate Logic](readings/predicate_logic.pdf) | [quantified logic 🔒](https://drive.proton.me/urls/4V0JSMJSDG#vhNAnL306kFw) | [exercises](homework/homework_4.pdf) |
 | 6 | 24.11. | Predicate Logic 2 | [pdf](slides/lecture6.pdf) | [Predicate Logic](readings/predicate_logic.pdf) |  |  |
 | 7 | 1.12. | Recap (prep. for midterm) | [pdf](slides/recap.pdf) | |  |  |
-| 8 | 15.12. | Formal Proofs | | [Natural deduction](readings/formal_proofs.pdf) |  [mathematical induction 🔒](https://drive.proton.me/urls/MWK23F2APW#8jzaRr8sPgEQ) |  |
+| 8 | 15.12. | Formal Proofs | | [Natural deduction](readings/formal_proofs.pdf) |  [mathematical induction 🔒](https://drive.proton.me/urls/MWK23F2APW#8jzaRr8sPgEQ) [inference](https://drive.proton.me/urls/9MF48WWHKG#5YbCp6jJRBpP) |  |
 
 
 
